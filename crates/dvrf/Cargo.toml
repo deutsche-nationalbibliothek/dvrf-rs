@@ -4,6 +4,7 @@ description = "A library to read and write the Data Validation Report Format (DV
 categories = ["parser-implementations"]
 keywords = ["code4lib"]
 
+authors.workspace = true
 edition.workspace = true
 license.workspace = true
 readme.workspace = true
